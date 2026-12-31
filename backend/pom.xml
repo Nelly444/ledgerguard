@@ -12,7 +12,8 @@
 	<artifactId>ledgerguard</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>ledgerguard</name>
-	<description/>
+	<description>Card authorization engine</description>
+	<!-- Empty on purpose: stops Spring Boot's values being inherited from the parent -->
 	<url/>
 	<licenses>
 		<license/>
@@ -93,6 +94,12 @@
 			<plugin>
 				<groupId>org.springframework.boot</groupId>
 				<artifactId>spring-boot-maven-plugin</artifactId>
+				<configuration>
+					<!-- spring-boot:run uses the local database; a packaged jar does not -->
+					<profiles>
+						<profile>local</profile>
+					</profiles>
+				</configuration>
 			</plugin>
 		</plugins>
 	</build>

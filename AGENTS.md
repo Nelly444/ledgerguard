@@ -31,6 +31,8 @@ If they disagree, the PRD wins. Point out the conflict instead of picking silent
 
 These work once US-001 is done. Maven and `psql` are not installed on this machine.
 
+Run them from the `backend/` folder.
+
 - Start the database: `docker compose up -d`
 - Run the app: `./mvnw spring-boot:run`
 - Run all tests: `./mvnw verify`
